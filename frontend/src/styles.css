@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small app styles */
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+.container { max-width: 900px; margin: 2rem auto; padding: 1rem; }
+.btn { background-color: #1f2937; color: white; padding: 0.5rem 1rem; border-radius: 6px; }
+.input { border: 1px solid #d1d5db; padding: 0.5rem; border-radius: 6px; }
